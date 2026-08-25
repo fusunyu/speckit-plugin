@@ -1,0 +1,7 @@
+# speckit-plugin bundle patch: mounts the plugin into the host composition of a
+# dsh profile. On activation the plugin reads its bundled content/commands/*.md
+# and registers each as a slash command (/speckit-*), plus /speckit-init to
+# scaffold the .specify/ layout (templates, scripts, memory) into a project.
+- insert:
+    - id: speckit-plugin
+      name: speckit-plugin
