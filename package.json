@@ -1,7 +1,7 @@
 {
   "name": "speckit-plugin",
   "version": "1.0.0",
-  "description": "DeepSeek Harness host plugin: installs the GitHub spec-kit spec-driven-development slash commands (/speckit-*) and scaffolds the .specify/ layout.",
+  "description": "DeepSeek Harness host plugin: /speckit-init fetches the current GitHub spec-kit, scaffolds .specify/, and registers the /speckit-* slash commands.",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -11,7 +11,6 @@
   },
   "files": [
     "lib",
-    "content",
     "cordis.patch.yml",
     "README.md"
   ],
